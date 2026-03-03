@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Profile Card</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh; font-family: Arial;
+    }
+    .profile {
+      background: white; border-radius: 22px;
+      padding: 40px 30px; text-align: center;
+      width: 310px; box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+    .cover {
+      height: 80px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      border-radius: 15px; margin: -40px -30px 0; margin-bottom: 15px;
+    }
+    .avatar {
+      width: 90px; height: 90px; border-radius: 50%;
+      border: 4px solid white; background: #3498db;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 32px; font-weight: bold; color: white;
+      margin: -45px auto 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .name  { font-size: 22px; font-weight: bold; color: #2c3e50; }
+    .role  { color: #667eea; font-size: 13px; margin: 4px 0 12px; }
+    .bio   { font-size: 13px; color: #888; line-height: 1.7; }
+    .stats {
+      display: flex; justify-content: space-around;
+      margin: 20px 0; padding: 15px 0;
+      border-top: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;
+    }
+    .stat-num   { font-size: 20px; font-weight: bold; color: #2c3e50; }
+    .stat-label { font-size: 11px; color: #aaa; margin-top: 3px; }
+    .socials { display: flex; justify-content: center; gap: 10px; margin: 15px 0; }
+    .s-btn {
+      width: 38px; height: 38px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: white; text-decoration: none;
+      font-size: 14px; font-weight: bold;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .s-btn:hover { transform: scale(1.2); box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    .follow-btn {
+      display: block; margin-top: 15px; padding: 12px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white; border-radius: 25px;
+      text-decoration: none; font-size: 15px; font-weight: bold;
+      transition: opacity 0.3s;
+    }
+    .follow-btn:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <div class="cover"></div>
+    <div class="avatar">NP</div>
+    <div class="name">Nandhu Reddy</div>
+    <div class="role">Full Stack Developer 💻</div>
+    <div class="bio">Passionate developer who loves building beautiful web apps and solving complex problems.</div>
+    <div class="stats">
+      <div><div class="stat-num">128</div><div class="stat-label">Projects</div></div>
+      <div><div class="stat-num">4.5k</div><div class="stat-label">Followers</div></div>
+      <div><div class="stat-num">320</div><div class="stat-label">Following</div></div>
+    </div>
+    <div class="socials">
+      <a href="#" class="s-btn" style="background:#3b5998;">f</a>
+      <a href="#" class="s-btn" style="background:#1da1f2;">t</a>
+      <a href="#" class="s-btn" style="background:#e1306c;">📷</a>
+      <a href="#" class="s-btn" style="background:#0077b5;">in</a>
+      <a href="#" class="s-btn" style="background:#333;">gh</a>
+    </div>
+    <a href="#" class="follow-btn">+ Follow</a>
+  </div>
+</body>
+</html>

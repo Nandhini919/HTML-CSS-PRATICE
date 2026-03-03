@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hero Section</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial; }
+    nav {
+      position: absolute; top: 0; left: 0; right: 0;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 60px; z-index: 10;
+    }
+    .logo { color: white; font-size: 22px; font-weight: bold; }
+    .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; margin-left: 25px; font-size: 14px; transition: color 0.3s; }
+    .nav-links a:hover { color: white; }
+    .hero {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; text-align: center;
+      padding: 20px; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute;
+      width: 500px; height: 500px; border-radius: 50%;
+      background: rgba(102, 126, 234, 0.15);
+      top: -100px; right: -100px;
+    }
+    .hero::after {
+      content: ''; position: absolute;
+      width: 300px; height: 300px; border-radius: 50%;
+      background: rgba(118, 75, 162, 0.15);
+      bottom: -50px; left: -50px;
+    }
+    .hero-content { position: relative; z-index: 5; }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(102,126,234,0.2);
+      border: 1px solid rgba(102,126,234,0.5);
+      color: #a29bfe; padding: 6px 18px;
+      border-radius: 20px; font-size: 13px; margin-bottom: 20px;
+    }
+    h1 { font-size: 58px; color: white; line-height: 1.2; margin-bottom: 20px; }
+    h1 span { color: #667eea; }
+    .subtitle { font-size: 18px; color: rgba(255,255,255,0.65); max-width: 550px; margin: 0 auto 35px; line-height: 1.7; }
+    .btn-group { display: flex; gap: 15px; justify-content: center; }
+    .btn-p {
+      padding: 15px 35px; background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white; border-radius: 10px; text-decoration: none;
+      font-size: 16px; font-weight: bold; transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .btn-o {
+      padding: 15px 35px; 
+	  border: 2px solid rgba(255,255,255,0.4);
+      color: white; 
+	  border-radius: 10px;
+	  text-decoration: none;
+      font-size: 16px;
+	  transition: all 0.3s;
+    }
+    .btn-p:hover { 
+	transform: translateY(-3px); 
+	box-shadow: 0 10px 25px rgba(102,126,234,0.4);
+	}
+    .btn-o:hover { 
+	background: rgba(255,255,255,0.1);
+	}
+    .stats { 
+	display: flex; 
+	gap: 50px; 
+	justify-content: center;
+	margin-top: 60px;
+	padding-top: 40px;
+	border-top: 1px solid rgba(255,255,255,0.1);
+	}
+    .stat-num   {
+	font-size: 30px; 
+	font-weight: bold; 
+	color: white; 
+	}
+    .stat-label { 
+	font-size: 13px;
+	color: rgba(255,255,255,0.5);
+	margin-top: 4px;
+	}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">🚀 DevStudio</div>
+    <div class="nav-links">
+      <a href="#">Home</a><a href="#">About</a>
+      <a href="#">Services</a><a href="#">Contact</a>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-tag">✨ Welcome to the future</div>
+      <h1>We Build <span>Amazing</span><br>Web Experiences</h1>
+      <p class="subtitle">Transform your ideas into beautiful, functional websites that captivate your audience and drive results.</p>
+      <div class="btn-group">
+        <a href="#" class="btn-p">🚀 Get Started</a>
+        <a href="#" class="btn-o">▶ Watch Demo</a>
+      </div>
+      <div class="stats">
+        <div><div class="stat-num">500+</div><div class="stat-label">Projects Done</div></div>
+        <div><div class="stat-num">200+</div><div class="stat-label">Happy Clients</div></div>
+        <div><div class="stat-num">5★</div><div class="stat-label">Rating</div></div>
+        <div><div class="stat-num">8yrs</div><div class="stat-label">Experience</div></div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

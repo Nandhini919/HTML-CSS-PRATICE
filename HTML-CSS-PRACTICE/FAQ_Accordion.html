@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>13 - FAQ Accordion</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial; background: #f0f4f8; padding: 50px 20px; }
+    h2 { text-align: center; margin-bottom: 8px; color: #2c3e50; font-size: 28px; }
+    p  { text-align: center; color: #aaa; margin-bottom: 35px; }
+    .faq { max-width: 650px; margin: auto; }
+    .faq-item {
+      background: white; border-radius: 12px;
+      margin-bottom: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.07); overflow: hidden;
+    }
+    .faq-q {
+      padding: 20px 22px; font-size: 15px; font-weight: bold; color: #2c3e50;
+      cursor: pointer; display: flex; justify-content: space-between;
+      align-items: center; transition: background 0.3s;
+    }
+    .faq-q:hover { background: #f0f4f8; }
+    .faq-item.open .faq-q { background: #667eea; color: white; }
+    .arrow { font-size: 18px; transition: transform 0.3s; }
+    .faq-item.open .arrow { transform: rotate(180deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; font-size: 14px; color: #555; line-height: 1.8; }
+    .faq-item.open .faq-a { max-height: 200px; }
+    .faq-a-inner { padding: 18px 22px; }
+  </style>
+</head>
+<body>
+  <h2>❓ Frequently Asked Questions</h2>
+  <p>Click on a question to see the answer</p>
+  <div class="faq">
+    <div class="faq-item open">
+      <div class="faq-q" onclick="toggle(this)">What is HTML? <span class="arrow">▼</span></div>
+      <div class="faq-a"><div class="faq-a-inner">HTML stands for HyperText Markup Language. It is the standard language used to create and structure web pages using elements represented by tags.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">What is CSS used for? <span class="arrow">▼</span></div>
+      <div class="faq-a"><div class="faq-a-inner">CSS (Cascading Style Sheets) is used to style HTML elements. It controls layout, colors, fonts, spacing, and animations to make websites look beautiful.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">What is JavaScript? <span class="arrow">▼</span></div>
+      <div class="faq-a"><div class="faq-a-inner">JavaScript is a programming language that adds interactivity to web pages. It handles events, updates content dynamically, and communicates with servers.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">How long to learn web development? <span class="arrow">▼</span></div>
+      <div class="faq-a"><div class="faq-a-inner">With consistent practice, you can learn HTML and CSS basics in 1-2 months. JavaScript takes another 2-3 months. You can become job-ready in 6-12 months.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggle(this)">Do I need maths for web development? <span class="arrow">▼</span></div>
+      <div class="faq-a"><div class="faq-a-inner">Basic maths is sufficient. You need simple arithmetic for layouts and CSS calculations. Advanced mathematics is not required for most web development tasks.</div></div>
+    </div>
+  </div>
+  <script>
+    function toggle(el) {
+      const item = el.parentElement;
+      document.querySelectorAll('.faq-item').forEach(i => { if (i !== item) i.classList.remove('open'); });
+      item.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

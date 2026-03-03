@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Footer Design</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial; background: #f0f4f8; }
+    .page-content { text-align: center; padding: 80px 20px; color: #888; font-size: 18px; }
+    footer { background: #1a1a2e; color: #ccc; padding: 60px 60px 0; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; padding-bottom: 50px; border-bottom: 1px solid #2a2a3e; }
+    .footer-brand .logo { color: white; font-size: 22px; font-weight: bold; margin-bottom: 15px; }
+    .footer-brand p { font-size: 13px; line-height: 1.8; color: #888; max-width: 250px; }
+    .socials { display: flex; gap: 10px; margin-top: 20px; }
+    .s-icon {
+      width: 36px; height: 36px; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 14px; font-weight: bold; text-decoration: none;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .s-icon:hover { transform: translateY(-3px); opacity: 0.8; }
+    .footer-col h4 { color: white; font-size: 15px; margin-bottom: 18px; position: relative; padding-bottom: 10px; }
+    .footer-col h4::after { content: ''; position: absolute; left: 0; bottom: 0; width: 30px; height: 2px; background: #667eea; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { color: #888; text-decoration: none; font-size: 13px; transition: color 0.3s; }
+    .footer-col ul li a:hover { color: #667eea; }
+    .footer-col ul li a::before { content: "→ "; }
+    .newsletter p { font-size: 13px; color: #888; margin-bottom: 15px; line-height: 1.6; }
+    .email-form { display: flex; }
+    .email-form input { flex: 1; padding: 11px 14px; background: #2a2a3e; border: none; border-radius: 8px 0 0 8px; color: white; font-size: 13px; outline: none; }
+    .email-form button { padding: 11px 16px; background: #667eea; color: white; border: none; border-radius: 0 8px 8px 0; cursor: pointer; font-size: 13px; transition: background 0.3s; }
+    .email-form button:hover { background: #764ba2; }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; font-size: 13px; color: #555; }
+    .footer-bottom a { color: #667eea; text-decoration: none; margin-left: 15px; }
+  </style>
+</head>
+<body>
+  <div class="page-content">📄 Page Content Goes Here</div>
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">🚀 DevStudio</div>
+        <p>Building beautiful web experiences since 2016. We create modern, responsive websites that help businesses grow.</p>
+        <div class="socials">
+          <a href="#" class="s-icon" style="background:#3b5998;">f</a>
+          <a href="#" class="s-icon" style="background:#1da1f2;">t</a>
+          <a href="#" class="s-icon" style="background:#e1306c;">📷</a>
+          <a href="#" class="s-icon" style="background:#0077b5;">in</a>
+          <a href="#" class="s-icon" style="background:#333;">gh</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li><li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Web Design</a></li><li><a href="#">Development</a></li>
+          <li><a href="#">SEO</a></li><li><a href="#">Branding</a></li><li><a href="#">Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get the latest news, articles and tips delivered to your inbox.</p>
+        <div class="email-form">
+          <input type="email" placeholder="Your email">
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 DevStudio. All rights reserved.</span>
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

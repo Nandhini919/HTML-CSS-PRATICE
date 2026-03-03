@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Registration Form</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: linear-gradient(135deg, #f0f4f8, #e8eaf6); padding: 40px 20px; font-family: Arial; min-height: 100vh; }
+    .form-box { background: white; max-width: 520px; margin: auto; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
+    h2  { color: #2c3e50; margin-bottom: 5px; font-size: 24px; }
+    .sub { color: #aaa; font-size: 13px; margin-bottom: 30px; }
+    .row { display: flex; gap: 15px; }
+    .row .group { flex: 1; }
+    .group { margin-bottom: 20px; }
+    label { display: block; font-size: 13px; font-weight: bold; color: #555; margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%; padding: 12px 15px;
+      border: 2px solid #e8eaf6; border-radius: 10px;
+      font-size: 14px; outline: none;
+      transition: border 0.3s, box-shadow 0.3s; font-family: Arial;
+    }
+    input:focus, select:focus, textarea:focus { border-color: #667eea; box-shadow: 0 0 0 3px rgba(102,126,234,0.15); }
+    textarea { resize: none; height: 90px; }
+    .gender-group { display: flex; gap: 20px; }
+    .gender-option { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #555; cursor: pointer; }
+    input[type="radio"], input[type="checkbox"] { width: auto; }
+    .check-group { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #555; }
+    .check-group a { color: #667eea; }
+    .btn-submit {
+      width: 100%; padding: 14px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white; border: none; border-radius: 10px;
+      font-size: 16px; font-weight: bold;
+      cursor: pointer; transition: opacity 0.3s, transform 0.2s; margin-top: 10px;
+    }
+    .btn-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+    .login-link { text-align: center; margin-top: 15px; font-size: 13px; color: #888; }
+    .login-link a { color: #667eea; font-weight: bold; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>📝 Create Account</h2>
+    <p class="sub">Fill in the details below to get started</p>
+    <div class="row">
+      <div class="group"><label>First Name</label><input type="text" placeholder="Nandhu"></div>
+      <div class="group"><label>Last Name</label><input type="text" placeholder="Reddy"></div>
+    </div>
+    <div class="group"><label>Email Address</label><input type="email" placeholder="nandhu@email.com"></div>
+    <div class="group"><label>Phone Number</label><input type="tel" placeholder="+91 9876543210"></div>
+    <div class="row">
+      <div class="group"><label>Password</label><input type="password" placeholder="Min 8 characters"></div>
+      <div class="group"><label>Confirm Password</label><input type="password" placeholder="Repeat password"></div>
+    </div>
+    <div class="group"><label>Date of Birth</label><input type="date"></div>
+    <div class="group">
+      <label>Gender</label>
+      <div class="gender-group">
+        <label class="gender-option"><input type="radio" name="gender"> Male</label>
+        <label class="gender-option"><input type="radio" name="gender"> Female</label>
+        <label class="gender-option"><input type="radio" name="gender"> Other</label>
+      </div>
+    </div>
+    <div class="group">
+      <label>City</label>
+      <select>
+        <option value="">-- Select City --</option>
+        <option>Hyderabad</option><option>Chennai</option>
+        <option>Bangalore</option><option>Mumbai</option><option>Delhi</option>
+      </select>
+    </div>
+    <div class="group"><label>About You (Optional)</label><textarea placeholder="Tell us something about yourself..."></textarea></div>
+    <div class="group">
+      <div class="check-group">
+        <input type="checkbox" id="terms">
+        <label for="terms">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></label>
+      </div>
+    </div>
+    <button class="btn-submit">Create Account</button>
+    <div class="login-link">Already have an account? <a href="#">Login here</a></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Styled Table</title>
+  <style>
+    body { font-family: Arial; padding: 40px; background: #f0f4f8; }
+    h2   { color: #2c3e50; margin-bottom: 20px; }
+    .table-wrap { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 25px rgba(0,0,0,0.1); }
+    table { width: 100%; border-collapse: collapse; }
+    thead tr { background: linear-gradient(135deg, #667eea, #764ba2); color: white; }
+    th, td   { padding: 15px 20px; text-align: left; font-size: 14px; }
+    tbody tr:nth-child(even) { background: #f8f9ff; }
+    tbody tr:hover { background: #eef2ff; transition: background 0.2s; }
+    .badge { padding: 4px 14px; border-radius: 20px; font-size: 12px; font-weight: bold; display: inline-block; }
+    .active   { background: #d5f5e3; color: #1e8449; }
+    .pending  { background: #fef9e7; color: #d68910; }
+    .inactive { background: #fadbd8; color: #c0392b; }
+    .avatar-cell { display: flex; align-items: center; gap: 10px; }
+    .mini-avatar {
+      width: 35px; height: 35px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 13px; font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>👥 Employee List</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>#</th><th>Employee</th><th>Department</th><th>Salary</th><th>Joined</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td><div class="avatar-cell"><div class="mini-avatar" style="background:#e74c3c;">RK</div>Ravi Kumar</div></td><td>Web Dev</td><td>₹45,000</td><td>Jan 2022</td><td><span class="badge active">Active</span></td></tr>
+        <tr><td>2</td><td><div class="avatar-cell"><div class="mini-avatar" style="background:#3498db;">PS</div>Priya Sharma</div></td><td>UI Design</td><td>₹38,000</td><td>Mar 2022</td><td><span class="badge pending">Pending</span></td></tr>
+        <tr><td>3</td><td><div class="avatar-cell"><div class="mini-avatar" style="background:#2ecc71;">SR</div>Suresh Reddy</div></td><td>Java Dev</td><td>₹52,000</td><td>Jun 2021</td><td><span class="badge active">Active</span></td></tr>
+        <tr><td>4</td><td><div class="avatar-cell"><div class="mini-avatar" style="background:#9b59b6;">AD</div>Anjali Devi</div></td><td>QA Testing</td><td>₹35,000</td><td>Aug 2023</td><td><span class="badge inactive">Inactive</span></td></tr>
+        <tr><td>5</td><td><div class="avatar-cell"><div class="mini-avatar" style="background:#f39c12;">KB</div>Kiran Babu</div></td><td>DevOps</td><td>₹60,000</td><td>Feb 2020</td><td><span class="badge active">Active</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

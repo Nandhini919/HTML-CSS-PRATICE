@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Full Landing Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial; color: #333; }
+    a    { text-decoration: none; }
+
+    /* NAVBAR */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; background: white;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 60px; box-shadow: 0 2px 15px rgba(0,0,0,0.1); z-index: 100;
+    }
+    .logo { font-size: 22px; font-weight: bold; color: #667eea; }
+    .nav-links a { color: #555; font-size: 14px; margin-left: 28px; transition: color 0.3s; }
+    .nav-links a:hover { color: #667eea; }
+    .nav-btn { padding: 9px 22px; background: #667eea; color: white !important; border-radius: 8px; font-weight: bold; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 100px 20px 60px;
+    }
+    .hero h1 { font-size: 52px; color: white; line-height: 1.2; margin-bottom: 18px; }
+    .hero h1 span { color: #667eea; }
+    .hero p  { font-size: 18px; color: rgba(255,255,255,0.65); max-width: 550px; margin: 0 auto 35px; line-height: 1.7; }
+    .hero-btns { display: flex; gap: 15px; justify-content: center; }
+    .btn-hp { padding: 14px 32px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; border-radius: 10px; font-size: 15px; font-weight: bold; transition: transform 0.3s; }
+    .btn-hs { padding: 14px 32px; border: 2px solid rgba(255,255,255,0.35); color: white; border-radius: 10px; font-size: 15px; transition: background 0.3s; }
+    .btn-hp:hover { transform: translateY(-3px); }
+    .btn-hs:hover { background: rgba(255,255,255,0.1); }
+
+    /* FEATURES */
+    .features { padding: 80px 60px; background: #f8f9ff; }
+    .section-title { text-align: center; font-size: 30px; color: #2c3e50; margin-bottom: 8px; }
+    .section-sub   { text-align: center; color: #aaa; margin-bottom: 50px; font-size: 15px; }
+    .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; max-width: 950px; margin: auto; }
+    .feat-card { background: white; border-radius: 16px; padding: 30px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.07); transition: transform 0.3s; }
+    .feat-card:hover { transform: translateY(-8px); }
+    .feat-icon  { font-size: 40px; margin-bottom: 15px; }
+    .feat-title { font-size: 17px; font-weight: bold; color: #2c3e50; margin-bottom: 10px; }
+    .feat-desc  { font-size: 13px; color: #888; line-height: 1.7; }
+
+    /* HOW IT WORKS */
+    .how { padding: 80px 60px; background: white; }
+    .steps { display: flex; justify-content: center; gap: 0; max-width: 800px; margin: auto; position: relative; }
+    .steps::before { content: ''; position: absolute; top: 35px; left: 15%; right: 15%; height: 3px; background: linear-gradient(90deg, #667eea, #764ba2); }
+    .step       { text-align: center; flex: 1; position: relative; }
+    .step-num   { width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #667eea, #764ba2); color: white; font-size: 22px; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; position: relative; z-index: 2; }
+    .step-title { font-size: 15px; font-weight: bold; color: #2c3e50; margin-bottom: 8px; }
+    .step-desc  { font-size: 13px; color: #aaa; padding: 0 10px; }
+
+    /* STATS */
+    .stats-section { background: linear-gradient(135deg, #667eea, #764ba2); padding: 60px; display: flex; justify-content: space-around; align-items: center; }
+    .stat { text-align: center; }
+    .stat-n { font-size: 45px; font-weight: bold; color: white; }
+    .stat-l { font-size: 14px; color: rgba(255,255,255,0.75); margin-top: 6px; }
+
+    /* CTA */
+    .cta { background: #f8f9ff; padding: 80px 60px; text-align: center; }
+    .cta h2 { font-size: 34px; color: #2c3e50; margin-bottom: 15px; }
+    .cta p  { color: #888; margin-bottom: 30px; font-size: 15px; }
+    .cta-btn { display: inline-block; padding: 16px 40px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; border-radius: 12px; font-size: 17px; font-weight: bold; transition: transform 0.3s, box-shadow 0.3s; }
+    .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(102,126,234,0.4); }
+
+    /* FOOTER */
+    footer { background: #1a1a2e; color: #555; text-align: center; padding: 25px; font-size: 13px; }
+    footer span { color: #667eea; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">🚀 DevStudio</div>
+    <div class="nav-links">
+      <a href="#">Home</a><a href="#">Features</a>
+      <a href="#">Pricing</a><a href="#">About</a>
+      <a href="#" class="nav-btn">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Build Your Dream<br><span>Website Today</span></h1>
+      <p>The most powerful platform for creating stunning websites. No coding required. Launch in minutes.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-hp">🚀 Start Free Trial</a>
+        <a href="#" class="btn-hs">▶ Watch Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2 class="section-title">Why Choose Us?</h2>
+    <p class="section-sub">Everything you need to build professional websites</p>
+    <div class="features-grid">
+      <div class="feat-card"><div class="feat-icon">⚡</div><div class="feat-title">Lightning Fast</div><div class="feat-desc">Optimized for performance. Your website loads in milliseconds for the best user experience.</div></div>
+      <div class="feat-card"><div class="feat-icon">📱</div><div class="feat-title">Fully Responsive</div><div class="feat-desc">Looks perfect on all devices — desktop, tablet, and mobile. No extra work needed.</div></div>
+      <div class="feat-card"><div class="feat-icon">🔒</div><div class="feat-title">Secure & Reliable</div><div class="feat-desc">Enterprise-grade security with 99.9% uptime guarantee. Your data is always safe.</div></div>
+      <div class="feat-card"><div class="feat-icon">🎨</div><div class="feat-title">Beautiful Templates</div><div class="feat-desc">200+ professionally designed templates to get you started instantly.</div></div>
+      <div class="feat-card"><div class="feat-icon">📊</div><div class="feat-title">Analytics Built-in</div><div class="feat-desc">Track visitors, conversions, and performance with our built-in analytics dashboard.</div></div>
+      <div class="feat-card"><div class="feat-icon">🛠️</div><div class="feat-title">24/7 Support</div><div class="feat-desc">Our dedicated team is always here to help. Get answers in minutes, not days.</div></div>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-sub">Get your website live in 3 simple steps</p>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-title">Choose Template</div><div class="step-desc">Pick from 200+ beautiful templates that match your style.</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-title">Customize It</div><div class="step-desc">Add your content, images, and branding with our easy editor.</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-title">Go Live!</div><div class="step-desc">Publish your website with one click and share it with the world.</div></div>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="stat"><div class="stat-n">50K+</div><div class="stat-l">Happy Users</div></div>
+    <div class="stat"><div class="stat-n">200+</div><div class="stat-l">Templates</div></div>
+    <div class="stat"><div class="stat-n">99.9%</div><div class="stat-l">Uptime</div></div>
+    <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Support</div></div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to Build Something Amazing?</h2>
+    <p>Join 50,000+ businesses already using DevStudio to grow online.</p>
+    <a href="#" class="cta-btn">🚀 Start Your Free Trial</a>
+  </section>
+
+  <footer>
+    <p>© 2026<span>DevStudio</span>. All rights are reserved.</p>
+  </footer>
+
+</body>
+</html>

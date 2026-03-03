@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Color Cards</title>
+  <style>
+    body { font-family: Arial; background: #1a1a2e; padding: 40px; text-align: center; }
+    h2 { color: white; margin-bottom: 30px; font-size: 26px; }
+    .grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .card {
+      width: 160px; height: 160px;
+      border-radius: 15px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      color: white; font-size: 16px; font-weight: bold;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+    .card:hover { transform: translateY(-12px); box-shadow: 0 16px 30px rgba(0,0,0,0.5); }
+    .card .hex  { font-size: 12px; opacity: 0.8; margin-top: 6px; }
+    .card .icon { font-size: 30px; margin-bottom: 5px; }
+    .red    { background: #e74c3c; }
+    .blue   { background: #3498db; }
+    .green  { background: #2ecc71; }
+    .purple { background: #9b59b6; }
+    .orange { background: #e67e22; }
+    .teal   { background: #1abc9c; }
+    .pink   { background: #e91e8c; }
+    .dark   { background: #2c3e50; }
+    .yellow { background: #f1c40f; color: #333; }
+  </style>
+</head>
+<body>
+  <h2>🎨 CSS Color Cards</h2>
+  <div class="grid">
+    <div class="card red">   <div class="icon">🔴</div>Red    <div class="hex">#e74c3c</div></div>
+    <div class="card blue">  <div class="icon">🔵</div>Blue   <div class="hex">#3498db</div></div>
+    <div class="card green"> <div class="icon">🟢</div>Green  <div class="hex">#2ecc71</div></div>
+    <div class="card purple"><div class="icon">🟣</div>Purple <div class="hex">#9b59b6</div></div>
+    <div class="card orange"><div class="icon">🟠</div>Orange <div class="hex">#e67e22</div></div>
+    <div class="card teal">  <div class="icon">💎</div>Teal   <div class="hex">#1abc9c</div></div>
+    <div class="card pink">  <div class="icon">🌸</div>Pink   <div class="hex">#e91e8c</div></div>
+    <div class="card dark">  <div class="icon">⚫</div>Dark   <div class="hex">#2c3e50</div></div>
+    <div class="card yellow"><div class="icon">🟡</div>Yellow <div class="hex">#f1c40f</div></div>
+  </div>
+</body>
+</html>

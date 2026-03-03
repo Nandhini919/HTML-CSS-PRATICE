@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Navigation Bar</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial; background: #f0f0f0; }
+    nav {
+      background-color: #2c3e50;
+      padding: 0 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    }
+    .logo { color: #f39c12; font-size: 24px; font-weight: bold; padding: 18px 0; }
+    ul { list-style: none; display: flex; }
+    ul li a {
+      display: block; color: #ecf0f1;
+      text-decoration: none; padding: 20px 18px;
+      font-size: 15px; transition: background 0.3s, color 0.3s;
+    }
+    ul li a:hover { background-color: #f39c12; color: #2c3e50; }
+    ul li a.active { background-color: #f39c12; color: #2c3e50; }
+    .hero { text-align: center; padding: 100px 20px; color: #333; }
+    .hero h1 { font-size: 40px; margin-bottom: 15px; }
+    .hero p  { font-size: 18px; color: #666; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">🌐 MyWebsite</div>
+    <ul>
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <h1>Welcome to MyWebsite</h1>
+    <p>Hover over the navigation links to see the hover effect!</p>
+  </div>
+</body>
+</html>
