@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>HTML Tables</title>
+</head>
+<body>
+  <h1>HTML Tables</h1>
+
+  <h2>Basic Table</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>City</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Alice</td>
+        <td>25</td>
+        <td>New York</td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>30</td>
+        <td>London</td>
+      </tr>
+      <tr>
+        <td>Charlie</td>
+        <td>22</td>
+        <td>Tokyo</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Total: 3 people</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <h2>Table with Merged Cells</h2>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th colspan="2">Full Name</th>
+      <th>Score</th>
+    </tr>
+    <tr>
+      <td>First</td>
+      <td>Last</td>
+      <td rowspan="2">100</td>
+    </tr>
+    <tr>
+      <td>John</td>
+      <td>Doe</td>
+    </tr>
+  </table>
+</body>
+</html>
